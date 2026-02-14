@@ -1,0 +1,112 @@
+[
+    {
+        "question": "When does the authority for operational control transfer from the IOCC to the Commander?",
+        "options": [
+            {
+                "text": "At the crew briefing.",
+                "isCorrect": false
+            },
+            {
+                "text": "2 hours before departure.",
+                "isCorrect": false
+            },
+            {
+                "text": "When the Commander commences his duty for the flight.",
+                "isCorrect": true
+            },
+            {
+                "text": "Upon receiving the flight plan.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "During a flight, authority is delegated to the IOCC 2 hours before flight departure. Thereafter the Commander shall exercise immediate operational control over the flight."
+    },
+    {
+        "question": "If you, as Commander, need to divert, what is your primary responsibility towards the IOCC?",
+        "options": [
+            {
+                "text": "Wait for the IOCC to select a diversion airport.",
+                "isCorrect": false
+            },
+            {
+                "text": "Inform the IOCC as soon as possible.",
+                "isCorrect": true
+            },
+            {
+                "text": "Divert first, then inform the IOCC after landing.",
+                "isCorrect": false
+            },
+            {
+                "text": "Request diversion permission from the nearest ATC.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "If, for any reason, it's impossible to reach the destination airport, the PIC should inform the IOCC as soon as possible."
+    },
+    {
+        "question": "What is the Commander's role regarding passenger disembarkation during a disruption?",
+        "options": [
+            {
+                "text": "Disembark passengers immediately to ensure their comfort.",
+                "isCorrect": false
+            },
+            {
+                "text": "Coordinate with the on-duty station manager or IOCC before disembarking.",
+                "isCorrect": true
+            },
+            {
+                "text": "Delegate the decision entirely to the cabin chief.",
+                "isCorrect": false
+            },
+            {
+                "text": "Wait for passengers to request disembarkation.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "In case of disruption, passengers aren't immediately disembarked after landing. Crew shall coordinate with the on duty station manager directly or via IOCC before."
+    },
+    {
+        "question": "Under what circumstances can a Commander anticipate a departure?",
+        "options": [
+            {
+                "text": "To make up for a previous delay.",
+                "isCorrect": false
+            },
+            {
+                "text": "For commercial reasons to ensure an on-time arrival.",
+                "isCorrect": false
+            },
+            {
+                "text": "For safety reasons only.",
+                "isCorrect": true
+            },
+            {
+                "text": "Anytime, as long as it's within 10 minutes of the scheduled time.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The PIC can anticipate the departure only for safety reasons. The station manager and the IOCC shall be informed."
+    },
+    {
+        "question": "What does the acronym 'FDM' stand for in the context of the Safety Management System?",
+        "options": [
+            {
+                "text": "Flight Deviation Management",
+                "isCorrect": false
+            },
+            {
+                "text": "Fatigue Data Monitoring",
+                "isCorrect": false
+            },
+            {
+                "text": "Flight Data Monitoring",
+                "isCorrect": true
+            },
+            {
+                "text": "Final Decision Making",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The purpose of Flight Data Monitoring (FDM) is to identify incident precursors and assisting the crews in learning from exceedances of the normal flight operation envelope or from incidents."
+    }
+]

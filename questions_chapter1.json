@@ -1,0 +1,112 @@
+[
+    {
+        "question": "Who has the final authority over all decisions regarding the operational control of the flight?",
+        "options": [
+            {
+                "text": "Flight Operations Manager",
+                "isCorrect": false
+            },
+            {
+                "text": "Accountable Manager",
+                "isCorrect": false
+            },
+            {
+                "text": "The Commander",
+                "isCorrect": true
+            },
+            {
+                "text": "Chief Pilot",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The Commander has the sole authority in relation to the operation of the aircraft. He exercises the final authority over all decisions regarding operational control during the course of the flight."
+    },
+    {
+        "question": "In an emergency situation, what authority does the Commander have regarding operational procedures?",
+        "options": [
+            {
+                "text": "Must strictly follow all procedures.",
+                "isCorrect": false
+            },
+            {
+                "text": "Can only deviate with explicit permission from the Flight Operations Manager.",
+                "isCorrect": false
+            },
+            {
+                "text": "May deviate from rules, operational procedures, and standard methods in the interest of safety.",
+                "isCorrect": true
+            },
+            {
+                "text": "Must consult with ATC before any deviation.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "In an emergency situation that requires immediate decision and action, the Commander has the authority to take any action he considers necessary under the circumstances. In such cases he may deviate from rules, operational procedures and standard methods, in the interest of safety."
+    },
+    {
+        "question": "Which document defines permissible unserviceabilities and is crucial for the Commander's decision-making regarding aircraft acceptance?",
+        "options": [
+            {
+                "text": "Flight Operations Manual Part B",
+                "isCorrect": false
+            },
+            {
+                "text": "Minimum Equipment List (MEL)",
+                "isCorrect": true
+            },
+            {
+                "text": "Aircraft Maintenance Log",
+                "isCorrect": false
+            },
+            {
+                "text": "Air Operator Certificate (AOC)",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "MEL (Minimum Equipment List) & CDL (Configuration Deviation List) are critical operational documents that define permissible unserviceabilities. The Commander's authority to accept an aircraft with MEL/CDL items is a key decision-making point, requiring deep understanding of their implications."
+    },
+    {
+        "question": "From what point does the Commander's responsibility for the safety and security of all crew members, passengers, and cargo begin?",
+        "options": [
+            {
+                "text": "When the aircraft doors are closed for departure.",
+                "isCorrect": false
+            },
+            {
+                "text": "When the aircraft is cleared for pushback.",
+                "isCorrect": false
+            },
+            {
+                "text": "As soon as the commander arrives on board the aircraft.",
+                "isCorrect": true
+            },
+            {
+                "text": "Upon engine start.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The Commander is solely responsible for the safety and security of all crew members, passengers, and cargo from the moment they assume command until disembarkation."
+    },
+    {
+        "question": "What is the Commander's obligation regarding required documentation for the flight?",
+        "options": [
+            {
+                "text": "Ensure all documentation is uploaded to the airline's cloud server.",
+                "isCorrect": false
+            },
+            {
+                "text": "Verify that only essential documents are onboard to reduce weight.",
+                "isCorrect": false
+            },
+            {
+                "text": "Ensure all required documentation, including current maps, charts and associated data for diversions, is onboard.",
+                "isCorrect": true
+            },
+            {
+                "text": "Delegate all documentation checks to the First Officer.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The Commander shall ensure that all the required documentation for the flight is on board, including current maps, charts and associated data to cover the intended operations and possible diversions are available."
+    }
+]

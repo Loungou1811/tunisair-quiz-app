@@ -1,0 +1,112 @@
+[
+    {
+        "question": "According to the document, who is primarily responsible for the operation and safety of an aircraft during flight time?",
+        "options": [
+            {
+                "text": "The Co-Pilot",
+                "isCorrect": false
+            },
+            {
+                "text": "The Pilot in Command",
+                "isCorrect": true
+            },
+            {
+                "text": "The Senior Cabin Crew Member",
+                "isCorrect": false
+            },
+            {
+                "text": "The Flight Operations Officer",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 4.1.2.2 (a) defines 'Pilot in Command' as 'the pilot at the aircraft controls, responsible for the operation and safety of an aircraft during flight time.'"
+    },
+    {
+        "question": "What is the minimum flight crew requirement for normal operations in Tunisair aircraft?",
+        "options": [
+            {
+                "text": "1 Pilot",
+                "isCorrect": false
+            },
+            {
+                "text": "2 Pilots (Commander and Co-pilot)",
+                "isCorrect": true
+            },
+            {
+                "text": "3 Pilots",
+                "isCorrect": false
+            },
+            {
+                "text": "It depends on the flight duration.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 4.1.2.1 (b) states: 'For normal operations all Tunisair aircraft require a minimum of 2 pilots consisting of Commander and co-pilot who are suitably qualified and competent to conduct the duties assigned to them.'"
+    },
+    {
+        "question": "Can a Commander delegate the conduct of a flight, and what is their status after delegation?",
+        "options": [
+            {
+                "text": "No, a Commander must always personally conduct the entire flight.",
+                "isCorrect": false
+            },
+            {
+                "text": "Yes, to a relief pilot, and they cease to be the Commander of that flight.",
+                "isCorrect": false
+            },
+            {
+                "text": "Yes, to a relief pilot, but the delegating pilot remains Commander of the flight.",
+                "isCorrect": true
+            },
+            {
+                "text": "Only in emergency situations, and only to a fully qualified Captain.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The document, under '4.2.1. General (ORO.FC.105)', states: 'The Commander: \u2022 May delegate the conduct of the f light or of part of the flight to a relief pilot (pilot in command), but remains Commander of the flight.'"
+    },
+    {
+        "question": "In the event of incapacitation of the Commander in a flight crew composed of two pilots, who takes authority?",
+        "options": [
+            {
+                "text": "Air Traffic Control",
+                "isCorrect": false
+            },
+            {
+                "text": "The Senior Cabin Crew Member",
+                "isCorrect": false
+            },
+            {
+                "text": "The second pilot",
+                "isCorrect": true
+            },
+            {
+                "text": "The flight must immediately divert to the nearest suitable airport.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 4.3.2 'Succession of command in case of incapacitation of the Commander' states: '\u2022 Flight crew composed of two pilots: The second pilot takes the authority over all persons on board the aircraft until the normal chain of command can be re- established.'"
+    },
+    {
+        "question": "Which of the following is the correct order of the chain of command according to the document?",
+        "options": [
+            {
+                "text": "First Officer, Captain, Purser, Safety Pilot",
+                "isCorrect": false
+            },
+            {
+                "text": "Captain (Pilot-in-command), Safety Pilot (if carried), First Officer (Second-in-command), Purser, Other Cabin crew in order of seniority",
+                "isCorrect": true
+            },
+            {
+                "text": "Captain, Purser, First Officer, Safety Pilot",
+                "isCorrect": false
+            },
+            {
+                "text": "Safety Pilot, Captain, First Officer, Purser",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 4.3.3 'Chain of command' explicitly lists the order as: '\u2013 Captain (Pilot-in-command). \u2013 Safety Pilot, (if carried). \u2013 First Officer (Second-in-command). \u2013 Purser. \u2013 Other Cabin crew in order of seniority.'"
+    }
+]

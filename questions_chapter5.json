@@ -1,0 +1,112 @@
+[
+    {
+        "question": "What is the minimum flight time experience, including time within the company, required for a First Officer to be nominated for the Tunisair Command Course?",
+        "options": [
+            {
+                "text": "2000 Flight Hours, including 1000 within the company",
+                "isCorrect": false
+            },
+            {
+                "text": "3000 Flight Hours, including 1500 within the company",
+                "isCorrect": false
+            },
+            {
+                "text": "4000 Flight Hours, including 2000 within the company",
+                "isCorrect": true
+            },
+            {
+                "text": "5000 Flight Hours, including 2500 within the company",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "When upgrading from co -pilot to captain... A minimum of 4000 flight hours including 2000 within the company."
+    },
+    {
+        "question": "Who has the ultimate authority to cancel a Pilot in Command Under Supervision (PICUS) session and revert to normal flight operations?",
+        "options": [
+            {
+                "text": "The First Officer acting as PICUS",
+                "isCorrect": false
+            },
+            {
+                "text": "Air Traffic Control",
+                "isCorrect": false
+            },
+            {
+                "text": "The Commander",
+                "isCorrect": true
+            },
+            {
+                "text": "The Senior Cabin Crew Member",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "At any time or under specific circumstances (Operational complexity, weather conditions, air traffic congestion, etc.), the Commander reserves the authority to cancel the supervisory session and revert to normal flight operations."
+    },
+    {
+        "question": "What is the validity period for route and aerodrome competence qualification?",
+        "options": [
+            {
+                "text": "6 calendar months",
+                "isCorrect": false
+            },
+            {
+                "text": "9 calendar months",
+                "isCorrect": false
+            },
+            {
+                "text": "12 calendar months",
+                "isCorrect": true
+            },
+            {
+                "text": "24 calendar months",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The period of validity of route and aerodrome competence qualification is 12 calendar months in addition to the remainder of: a. The month of qualification; b. The month of the latest operation on the route or to the aerodrome."
+    },
+    {
+        "question": "Which of the following aerodrome categories requires the Commander to be briefed and potentially visit the airport as an observer or undertake simulator instruction?",
+        "options": [
+            {
+                "text": "Category A",
+                "isCorrect": false
+            },
+            {
+                "text": "Category B",
+                "isCorrect": false
+            },
+            {
+                "text": "Category C",
+                "isCorrect": true
+            },
+            {
+                "text": "All categories",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "Prior to operating to a Category C aerodrome, the commander should be briefed and visit the airport as an observer and/or undertake instruction in a flight simulator with a dedicated visual database for that aerodrome."
+    },
+    {
+        "question": "What is the responsibility of the Senior Cabin Crewmember to the commander?",
+        "options": [
+            {
+                "text": "To manage in-flight catering services",
+                "isCorrect": false
+            },
+            {
+                "text": "To handle all passenger complaints directly",
+                "isCorrect": false
+            },
+            {
+                "text": "For the conduct and co-ordination of cabin safety and emergency procedures",
+                "isCorrect": true
+            },
+            {
+                "text": "To assist the First Officer in flight operations",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The senior cabin crewmember has responsibility to the commander for the conduct and co-ordination of cabin safety and emergency procedures specified in the operation Manual."
+    }
+]

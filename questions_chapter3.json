@@ -1,0 +1,112 @@
+[
+    {
+        "question": "What is the primary purpose of the Compliance Monitoring System (CMS)?",
+        "options": [
+            {
+                "text": "To discipline crew members who deviate from procedures.",
+                "isCorrect": false
+            },
+            {
+                "text": "To monitor compliance with operational procedures and standards to ensure safe operations.",
+                "isCorrect": true
+            },
+            {
+                "text": "To reduce operational costs by simplifying procedures.",
+                "isCorrect": false
+            },
+            {
+                "text": "To replace the Safety Management System (SMS).",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "The Compliance Monitoring's scope is to monitor the compliance with the operational procedures and standards established to ensure: Safe operations, Airworthy aircraft, Serviceability of both operational and safety equipment, and Training standards."
+    },
+    {
+        "question": "What is the key difference between an 'audit' and an 'inspection' in the context of Compliance Monitoring?",
+        "options": [
+            {
+                "text": "Audits are for maintenance, while inspections are for flight operations.",
+                "isCorrect": false
+            },
+            {
+                "text": "Audits are announced, while inspections are always a surprise.",
+                "isCorrect": false
+            },
+            {
+                "text": "Audits check the overall system and procedures, while inspections check a particular event, action, or document.",
+                "isCorrect": true
+            },
+            {
+                "text": "There is no difference; the terms are used interchangeably.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "An audit is a systematic, independent and documented process for obtaining evidence and evaluating it objectively, whereas an inspection is an independent documented conformity evaluation to observe a particular event, action, document, and judgement."
+    },
+    {
+        "question": "If a non-compliance is found during an audit, what is the required follow-up action?",
+        "options": [
+            {
+                "text": "The finding is noted for future reference.",
+                "isCorrect": false
+            },
+            {
+                "text": "The individual responsible is reported to the TCAA.",
+                "isCorrect": false
+            },
+            {
+                "text": "A corrective action plan must be implemented to address the root cause.",
+                "isCorrect": true
+            },
+            {
+                "text": "The procedure is immediately removed from the Operations Manual.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "Any evidence of non-compliance (finding) identified is communicated to the involved manager responsible for taking corrective action. Corrective action is the action to eliminate or mitigate the root cause(s) and prevent recurrence."
+    },
+    {
+        "question": "Why are non-compliance reports also transmitted to the Safety Manager?",
+        "options": [
+            {
+                "text": "For payroll and HR purposes.",
+                "isCorrect": false
+            },
+            {
+                "text": "To create a direct link between the Compliance (Quality) and Safety (SMS) systems, treating non-compliance as a potential safety risk.",
+                "isCorrect": true
+            },
+            {
+                "text": "Only if the non-compliance is related to a flight incident.",
+                "isCorrect": false
+            },
+            {
+                "text": "For statistical analysis with no direct safety implications.",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "Non-compliance increases the safety risks of the operations. For this reason the Non-Compliance reports (Audit/Inspection) should also be transmitted to the Safety Manager."
+    },
+    {
+        "question": "Who has the ultimate responsibility for resourcing corrective actions to re-establish compliance?",
+        "options": [
+            {
+                "text": "The individual auditor who found the issue.",
+                "isCorrect": false
+            },
+            {
+                "text": "The Compliance Monitoring Manager.",
+                "isCorrect": false
+            },
+            {
+                "text": "The Nominated Post Holder of the audited department.",
+                "isCorrect": false
+            },
+            {
+                "text": "The Accountable Manager.",
+                "isCorrect": true
+            }
+        ],
+        "explanation": "The Accountable Manager has the ultimate responsibility for resourcing the corrective actions and ensuring, through the Compliance monitoring Manager, that the corrective actions has re-established compliance with the standard required by the Authority."
+    }
+]

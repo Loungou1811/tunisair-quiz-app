@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 4 Quiz - Tunisair Upgrade</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-gray-900 text-gray-100 flex items-center justify-center min-h-screen">
+    <div class="glass-container p-8 rounded-lg shadow-lg max-w-2xl w-full">
+        <h1 class="text-3xl font-bold text-center mb-4" id="quiz-title">Tunisair Upgrade Quiz</h1>
+        
+        <div class="mb-6 text-center">
+            <label for="chapter-select" class="block text-lg font-medium text-gray-300 mb-2">Select Chapter:</label>
+            <select id="chapter-select" class="p-2 rounded bg-white border border-gray-600 text-gray-900 focus:ring-blue-500 focus:border-blue-500 block w-full pl-3 pr-10 py-2 text-base sm:text-sm rounded-md">
+                <option value="1" style="color: black;">Chapter 1: General</option>
+                <option value="2" style="color: black;">Chapter 2: Operational Control</option>
+                <option value="3" style="color: black;">Chapter 3: Quality System</option>
+                <option value="4" style="color: black;">Chapter 4: Crew Composition</option>
+                <option value="5" style="color: black;">Chapter 5: Flight Crew Member Qualification</option>
+                <option value="6" style="color: black;">Chapter 6: Crew Health Precautions</option>
+            </select>
+        </div>
+        
+        <div id="quiz-container">
+            <h2 class="text-2xl font-semibold text-center mb-6" id="chapter-title"></h2>
+            <div id="question-area" class="mb-6">
+                <p id="question-text" class="text-xl mb-4">Loading question...</p>
+                <div id="options-container" class="space-y-3">
+                    <!-- Quiz options will be injected here by JavaScript -->
+                </div>
+            </div>
+            
+            <button id="submit-btn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition duration-300">
+                Submit Answer
+            </button>
+            
+            <div id="feedback-area" class="mt-6 p-4 rounded-md hidden">
+                <p id="feedback-text" class="text-lg"></p>
+                <div id="explanation-area" class="mt-2 text-sm text-gray-300"></div>
+            </div>
+            
+            <button id="next-btn" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded mt-4 hidden transition duration-300">
+                Next Question
+            </button>
+        </div>
+
+        <div id="score-area" class="mt-8 text-center text-2xl font-semibold hidden">
+            <p>Your Score: <span id="current-score">0</span> / <span id="total-questions">0</span></p>
+            <button id="restart-btn" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded mt-4 transition duration-300">
+                Restart Quiz
+            </button>
+        </div>
+    </div>
+
+    <style>
+        .glass-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .option-btn {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .option-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+        .option-btn.selected {
+            background: rgba(100, 100, 255, 0.3);
+            border-color: rgba(100, 100, 255, 0.5);
+        }
+        .option-btn.correct {
+            background: rgba(16, 185, 129, 0.3); /* Tailwind green-500 with alpha */
+            border-color: rgba(16, 185, 129, 0.5);
+        }
+        .option-btn.wrong {
+            background: rgba(239, 68, 68, 0.3); /* Tailwind red-500 with alpha */
+            border-color: rgba(239, 68, 68, 0.5);
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

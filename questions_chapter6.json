@@ -1,0 +1,112 @@
+[
+    {
+        "question": "What is the minimum time period a crew member must abstain from consuming alcohol before reporting for flight duty?",
+        "options": [
+            {
+                "text": "6 hours",
+                "isCorrect": false
+            },
+            {
+                "text": "8 hours",
+                "isCorrect": false
+            },
+            {
+                "text": "12 hours",
+                "isCorrect": true
+            },
+            {
+                "text": "24 hours",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 6 states: 'No crew member shall consume alcohol less than 12 hours prior to the reporting for flight duty or the commencement of standby.'"
+    },
+    {
+        "question": "In the event of the Commander's incapacitation on a flight with a two-pilot crew, who assumes command?",
+        "options": [
+            {
+                "text": "The senior cabin crew member",
+                "isCorrect": false
+            },
+            {
+                "text": "The second pilot (First Officer)",
+                "isCorrect": true
+            },
+            {
+                "text": "Air Traffic Control",
+                "isCorrect": false
+            },
+            {
+                "text": "Command is lost until landing",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 6 states: 'In the case of a commander being incapacitated the normal devolution of command to the first officer (or the most senior pilot) applies.'"
+    },
+    {
+        "question": "What is the Commander's responsibility if a passenger on board shows symptoms of a communicable disease?",
+        "options": [
+            {
+                "text": "Administer medication immediately",
+                "isCorrect": false
+            },
+            {
+                "text": "Isolate the passenger in the lavatory",
+                "isCorrect": false
+            },
+            {
+                "text": "Report it promptly to air traffic control",
+                "isCorrect": true
+            },
+            {
+                "text": "Ask the cabin crew to handle it",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 6 states: 'The Pilot in command shall ensure that a suspected communicable disease ... is reported promptly to air traffic control...'"
+    },
+    {
+        "question": "According to the manual, what is the defined blood alcohol level tolerance for a crew member reporting for duty?",
+        "options": [
+            {
+                "text": "0.05%",
+                "isCorrect": false
+            },
+            {
+                "text": "0.03%",
+                "isCorrect": false
+            },
+            {
+                "text": "0.01%",
+                "isCorrect": false
+            },
+            {
+                "text": "Zero",
+                "isCorrect": true
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 6 states: 'For each crew members the tolerance level shall be at zero at the time of reporting to duty.'"
+    },
+    {
+        "question": "What is the company's policy on smoking for crew members?",
+        "options": [
+            {
+                "text": "Allowed only in the cabin",
+                "isCorrect": false
+            },
+            {
+                "text": "Allowed on the flight deck with commander's permission",
+                "isCorrect": false
+            },
+            {
+                "text": "Strictly forbidden in the cabin and cockpit",
+                "isCorrect": true
+            },
+            {
+                "text": "Permitted during non-critical flight phases",
+                "isCorrect": false
+            }
+        ],
+        "explanation": "OM-A Part A, Chapter 6 states: 'It is therefore strictly forbidden to smoke on the cabin and the cockpit whether on ground or in flight.'"
+    }
+]
